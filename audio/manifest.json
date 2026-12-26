@@ -1,0 +1,30 @@
+{
+ "sfx": [
+  "flip1",
+  "flip2",
+  "flip3",
+  "flip4",
+  "land1",
+  "land2",
+  "land3",
+  "stitch1",
+  "stitch2",
+  "fill1",
+  "fill2",
+  "bump1",
+  "bump2",
+  "stuck1",
+  "undo1",
+  "undo2",
+  "restart1",
+  "hint",
+  "win",
+  "star",
+  "coin1",
+  "tap1",
+  "tap2",
+  "open"
+ ],
+ "music": "music",
+ "music_s": 99.45
+}
